@@ -1,8 +1,8 @@
-# Snake Game (JavaScript)
+# Snake Game using (JavaScript)
 
 A classic **Snake Game** built using **vanilla JavaScript**, HTML, and CSS. The game runs directly in the browser and demonstrates core JavaScript concepts such as DOM manipulation, game loops, keyboard events, and basic game logic.
 
----
+--->
 
 ## Features
 
@@ -14,7 +14,7 @@ A classic **Snake Game** built using **vanilla JavaScript**, HTML, and CSS. The 
 * Restart functionality
 * Keyboard controls (Arrow keys)
 
----
+--->
 
 ## Technologies Used
 
